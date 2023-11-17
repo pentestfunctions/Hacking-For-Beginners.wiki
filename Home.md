@@ -1,14 +1,18 @@
+<h1 align="center" style="font-size: 200px;">
+  <img src="https://i.imgur.com/QLIhxDR.png" width="50">
+  Penetration Testing Methodology Guide
+  <img src="https://i.imgur.com/QLIhxDR.png" width="50">
+</h1>
+
+
 <div align="center">
-<img src="https://i.imgur.com/oIdQ0TL.png" width="450">
+<img src="https://i.imgur.com/gt1vWeQ.png" height="250">
 </div>
 <h6 align="center">
 <a href="https://twitter.com/intent/tweet?text=Check out the Hacking-For-Beginners repository for pentesting resources and cheatsheets: https://github.com/pentestfunctions/Hacking-For-Beginners" target="_blank">
   <img src="https://github.com/HotCakeX/Harden-Windows-Security/raw/main/images/SVGs/Twitter with URL.svg" alt="Twitter Share button">
 </a>
 <h6>
-
-# <img src="https://i.imgur.com/QLIhxDR.png" width="50">Penetration Testing Methodology Guide<img src="https://i.imgur.com/QLIhxDR.png" width="50">
-
 
 
 <details>
