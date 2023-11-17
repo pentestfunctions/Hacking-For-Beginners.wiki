@@ -73,5 +73,5 @@ knockpy example.com
 - [DNSDumpster](https://dnsdumpster.com/)
 - https://securitytrails.com/
 - https://shodan.io/
-
+- https://securitytrails.com/list/apex_domain/example.com
 > **Note:** Always ensure you have permission to perform these actions on the target domain to avoid legal issues.
