@@ -166,7 +166,7 @@
 
 <img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
-## <img src="https://i.imgur.com/hAUPok4.png" width="50">  11. **Parameter Testing and Vulnerability Scanning**<img src="https://i.imgur.com/hAUPok4.png" width="50"> 
+## <img src="https://i.imgur.com/1Dgi5QU.png" width="50">  11. **Parameter Testing and Vulnerability Scanning**<img src="https://i.imgur.com/1Dgi5QU.png" width="50"> 
    - Enumeration: Discovering parameters through browser developer tools, automated crawlers.
    - Testing:
       - **XSS Reflected**: Testing for unsanitized input reflected back in output.
