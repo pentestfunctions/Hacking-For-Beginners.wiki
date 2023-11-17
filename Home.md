@@ -16,20 +16,54 @@
 
 
 <details>
-  <summary>Penetration Testing and Security Tools</summary>
+  <summary>Penetration Testing Tools</summary>
 
   | Tool        | Description                                                      | Official Website                                      |
   |:------------|:-----------------------------------------------------------------|:------------------------------------------------------|
-  | Tails       | Live operating system for privacy and anonymity                   | [Tails Official Website](https://tails.boum.org/)    |
-  | Kali Linux  | Penetration testing and ethical hacking Linux distribution        | [Kali Linux Official Website](https://www.kali.org/) |
-  | Tor         | Anonymity network for online privacy and censorship resistance    | [Tor Official Website](https://www.torproject.org/) |
   | Metasploit  | Penetration testing and exploitation framework                    | [Metasploit Official Website](https://www.metasploit.com/) |
   | Wireshark   | Network protocol analyzer and packet capture tool                | [Wireshark Official Website](https://www.wireshark.org/) |
-  | Nmap        | Network discovery and security auditing tool                      | [Nmap Official Website](https://nmap.org/)          |
+  | Nmap        | Network discovery and security auditing tool                      | [Nmap Official Website](https://nmap.org/)           |
   | Burp Suite  | Web vulnerability scanner and proxy tool                         | [Burp Suite Official Website](https://portswigger.net/burp) |
   | OWASP Zap   | Open-source web application security scanner                      | [OWASP Zap Official Website](https://www.zaproxy.org/) |
-  | Snort       | Network intrusion detection and prevention system                | [Snort Official Website](https://www.snort.org/)    |
-  | GPG         | GNU Privacy Guard for encryption and digital signatures          | [GPG Official Website](https://gnupg.org/)          |
+  | Snort       | Network intrusion detection and prevention system                | [Snort Official Website](https://www.snort.org/)     |
+  | GPG         | GNU Privacy Guard for encryption and digital signatures          | [GPG Official Website](https://gnupg.org/)           |
+
+</details>
+
+<details>
+  <summary>Security-Focused Distributions</summary>
+
+  | Distribution | Description                                                      | Official Website                                      |
+  |:-------------|:-----------------------------------------------------------------|:------------------------------------------------------|
+  | Tails        | Live operating system for privacy and anonymity                  | [Tails Official Website](https://tails.boum.org/)     |
+  | Kali Linux   | Penetration testing and ethical hacking Linux distribution       | [Kali Linux Official Website](https://www.kali.org/)  |
+  | Parrot OS    | Security, development, and privacy-focused operating system      | [Parrot OS Official Website](https://www.parrotsec.org/) |
+
+</details>
+
+<details>
+  <summary>Ruby Packages for Penetration Testing</summary>
+
+  | Package  | Description                                                      | Official Website                                      |
+  |:---------|:-----------------------------------------------------------------|:------------------------------------------------------|
+  | WPScan   | WordPress security scanner                                        | [WPScan Official Website](https://wpscan.com/)        |
+  | Metasploit | Extensive penetration testing framework developed in Ruby        | [Metasploit Official Website](https://www.metasploit.com/) |
+  | Ronin    | Ruby platform for vulnerability research and exploit development | [Ronin Official Website](http://ronin-ruby.github.io/) |
+  | Snorby   | Web-based network security monitoring tool                       | [Snorby Official Website](https://snorby.org/)        |
+  | BetterCap | Network attack and monitoring tool                              | [BetterCap Official Website](https://www.bettercap.org/) |
+
+</details>
+
+<details>
+  <summary>Python Packages for Penetration Testing</summary>
+
+  | Package    | Description                                                      | Official Website                                         |
+  |:-----------|:-----------------------------------------------------------------|:---------------------------------------------------------|
+  | Scapy      | Powerful interactive packet manipulation program                | [Scapy Official Website](https://scapy.net/)             |
+  | SQLMap     | Automatic SQL injection and database takeover tool              | [SQLMap Official Website](http://sqlmap.org/)            |
+  | Pyrit      | Allows to create massive databases to pre-compute WPA/WPA2 passphrases | [Pyrit GitHub Repository](https://github.com/JPaulMora/Pyrit) |
+  | TheHarvester | Gather emails, subdomains, hosts, employee names, open ports and banners from different public sources | [TheHarvester GitHub Repository](https://github.com/laramies/theHarvester) |
+  | Impacket   | Collection of Python classes for working with network protocols | [Impacket GitHub Repository](https://github.com/SecureAuthCorp/impacket) |
 
 </details>
 
