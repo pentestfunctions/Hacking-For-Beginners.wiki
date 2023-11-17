@@ -3,6 +3,7 @@
   Penetration Testing Methodology Guide
   <img src="https://i.imgur.com/QLIhxDR.png" width="50">
 </h1>
+
 <div align="center">
   <img src="https://img.shields.io/github/stars/pentestfunctions/Hacking-For-Beginners?style=social" alt="GitHub stars">
   <img src="https://img.shields.io/github/forks/pentestfunctions/Hacking-For-Beginners?style=social" alt="GitHub forks">
@@ -37,6 +38,8 @@
 [![Ruby][ruby-shield]][ruby-url]
 [![Perl][perl-shield]][perl-url]
 
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
+
 <details>
   <summary>Penetration Testing Tools</summary>
 
@@ -44,11 +47,15 @@
   |:------------|:-----------------------------------------------------------------|:------------------------------------------------------|
   | Metasploit  | Penetration testing and exploitation framework                    | [Metasploit Official Website](https://www.metasploit.com/) |
   | Wireshark   | Network protocol analyzer and packet capture tool                | [Wireshark Official Website](https://www.wireshark.org/) |
-  | Nmap        | Network discovery and security auditing tool                      | [Nmap Official Website](https://nmap.org/)           |
+  | Nmap        | Network discovery and security auditing tool                     | [Nmap Official Website](https://nmap.org/)           |
   | Burp Suite  | Web vulnerability scanner and proxy tool                         | [Burp Suite Official Website](https://portswigger.net/burp) |
-  | OWASP Zap   | Open-source web application security scanner                      | [OWASP Zap Official Website](https://www.zaproxy.org/) |
+  | OWASP Zap   | Open-source web application security scanner                     | [OWASP Zap Official Website](https://www.zaproxy.org/) |
   | Snort       | Network intrusion detection and prevention system                | [Snort Official Website](https://www.snort.org/)     |
   | GPG         | GNU Privacy Guard for encryption and digital signatures          | [GPG Official Website](https://gnupg.org/)           |
+  | Nessus      | Comprehensive vulnerability scanning program                     | [Nessus Official Website](https://www.tenable.com/products/nessus) |
+  | Aircrack-ng | Suite for assessing WiFi network security                        | [Aircrack-ng Official Website](https://www.aircrack-ng.org/) |
+  | John the Ripper | Password cracking tool                                        | [John the Ripper Official Website](https://www.openwall.com/john/) |
+  | Hydra       | Fast network logon cracker                                       | [Hydra GitHub Repository](https://github.com/vanhauser-thc/thc-hydra) |
 
 </details>
 
@@ -60,6 +67,8 @@
   | Tails        | Live operating system for privacy and anonymity                  | [Tails Official Website](https://tails.boum.org/)     |
   | Kali Linux   | Penetration testing and ethical hacking Linux distribution       | [Kali Linux Official Website](https://www.kali.org/)  |
   | Parrot OS    | Security, development, and privacy-focused operating system      | [Parrot OS Official Website](https://www.parrotsec.org/) |
+  | BlackArch    | Arch Linux-based distribution for penetration testers and security researchers | [BlackArch Official Website](https://blackarch.org/) |
+  | BackBox      | Ubuntu-based distribution for security assessment and penetration testing | [BackBox Official Website](https://www.backbox.org/) |
 
 </details>
 
@@ -73,6 +82,7 @@
   | Ronin    | Ruby platform for vulnerability research and exploit development | [Ronin Official Website](http://ronin-ruby.github.io/) |
   | Snorby   | Web-based network security monitoring tool                       | [Snorby Official Website](https://snorby.org/)        |
   | BetterCap | Network attack and monitoring tool                              | [BetterCap Official Website](https://www.bettercap.org/) |
+  | Arachni  | Web Application Security Scanner Framework                       | [Arachni Official Website](https://www.arachni-scanner.com/) |
 
 </details>
 
@@ -86,14 +96,20 @@
   | Pyrit      | Allows to create massive databases to pre-compute WPA/WPA2 passphrases | [Pyrit GitHub Repository](https://github.com/JPaulMora/Pyrit) |
   | TheHarvester | Gather emails, subdomains, hosts, employee names, open ports and banners from different public sources | [TheHarvester GitHub Repository](https://github.com/laramies/theHarvester) |
   | Impacket   | Collection of Python classes for working with network protocols | [Impacket GitHub Repository](https://github.com/SecureAuthCorp/impacket) |
+  | Volatility | Advanced memory forensics framework                             | [Volatility Official Website](https://www.volatilityfoundation.org/) |
+  | ExploitDB  | Repository for exploits and software vulnerability references   | [ExploitDB Official Website](https://www.exploit-db.com/) |
 
 </details>
+
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ### 📚 Essential Resources for Penetration Testers
 
 - **Cheat Sheets:** [Pentest Book by Six2dez](https://pentestbook.six2dez.com/)
 - **OSINT Tools:** [OSINT Framework](https://osintframework.com/)
 - **Hacking Techniques:** [HackTricks](https://book.hacktricks.xyz/)
+
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/3w50V7U.png" width="50">  **Identifying Subdomains** <img src="https://i.imgur.com/3w50V7U.png" width="50">
    - Techniques: DNS enumeration, Search engine discovery, Certificate transparency logs.
