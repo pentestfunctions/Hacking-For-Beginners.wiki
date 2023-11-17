@@ -8,49 +8,49 @@
    - Techniques: DNS enumeration, Search engine discovery, Certificate transparency logs.
    - Tools: Sublist3r, Amass, Google Dorks, crt.sh.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/UOAurjD.png" width="50">**Identifying Virtual Hosts** <img src="https://i.imgur.com/UOAurjD.png" width="50"> 
    - Methods: Reverse IP lookup, Server banner grabbing.
    - Tools: Nmap with virtual host scanning scripts, Netcraft.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/409yiVH.png" width="50">**Identifying Alternative Websites on Ports**<img src="https://i.imgur.com/409yiVH.png" width="50">
    - Scanning: Enumerate services and open ports using tools like Nmap.
    - Identification: Banner grabbing, Service fingerprinting for web services on unconventional ports.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  4. **Source Code Reconnaissance**  4. **Source Code Reconnaissance**<img src="https://i.imgur.com/QLIhxDR.png" width="50">
    - Utilizing Code Search Tools: Grep.app, GitHub, GitLab.
    - Techniques: Pattern search for sensitive data, Endpoint discovery, Dependency checking.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  5. **Website OSINT (Open Source Intelligence)**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Techniques: Domain registration data, Archived web pages, Related domains/IPs.
    - Tools: WHOIS lookup, Wayback Machine, Shodan, Spyse.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  6. **Identifying the Web Application Firewall (WAF)**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Detection: HTTP response analysis, Error code analysis.
    - Evasion: IP rotation, Custom encryption of payloads, Using known bypass techniques.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  7. **Identifying and Analyzing Content Management Systems (CMS)**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Detection: CMS fingerprinting tools like Wappalyzer, BuiltWith.
    - Exploitation: Searching for known vulnerabilities based on CMS version, Plugin/theme enumeration.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  8. **Employee OSINT**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Gathering: LinkedIn, Company websites, Social media platforms.
    - Techniques: Identifying potential phishing targets, Gleaning organization structure.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  9. **Credential Testing and Account Security**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - **Account Cracking and Weak Password Testing**
@@ -67,13 +67,13 @@
      - **Password Reset Flaws**: Exploring weaknesses in password reset processes like insecure token generation, token interception, logic flaws.
      - **Account Recovery Exploits**: Identifying and exploiting weaknesses in account recovery questions and secondary authentication methods.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  10. **Directory Scanning and Exposure**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Techniques: Brute force directory and file name guessing.
    - Tools: DirBuster, Dirsearch, GoBuster.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  11. **Parameter Testing and Vulnerability Scanning**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Enumeration: Discovering parameters through browser developer tools, automated crawlers.
@@ -84,7 +84,7 @@
       - **Browser in Browser (BiB) Attacks**: Exploiting iframe vulnerabilities to mimic legitimate login prompts.
    - Exploitation: Crafting and deploying payloads, understanding context and encoding.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  12. **Non-Parameter Exploit Testing**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - **Social Engineering Techniques**:
@@ -111,13 +111,13 @@
    - **Side-Channel Attacks**: Identifying timing attacks, other side-channel vulnerabilities.
    - **Security Headers Analysis**: Testing for HTTP security headers.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  13. **Static Code Analysis**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - Tools: Semgrep, SonarQube, Fortify.
    - Methodologies: Regular code reviews, CI/CD integration for continuous analysis.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  14. **Advanced Exploitation Techniques**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - **Business Logic Errors**: Identifying and exploiting flaws in application processes.
@@ -125,18 +125,18 @@
    - **OAuth Flaws**: Exploiting misconfigurations in OAuth implementations.
    - **Server-Side Template Injection**: Identifying and exploiting template injection flaws.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  15. **Post-Exploitation Tactics**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - **Data Exfiltration**: Techniques for extracting data stealthily.
    - **Maintaining Access**: Methods for creating backdoors, persistence.
    - **Privilege Escalation**: Escalating access to higher privileges within the application.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
 ## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  16. **Reporting and Documentation**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
    - **Effective Reporting**: Clear, actionable findings.
    - **Remediation Recommendations**: Practical, prioritized security improvements.
    - **File Upload Vulnerabilities**: Assessing security of file upload features.
 
-<br>
+<img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
