@@ -210,7 +210,7 @@
 
 <img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
-## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  14. **Advanced Exploitation Techniques**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
+## <img src="https://i.imgur.com/fuGAT8Q.png" width="50">  14. **Advanced Exploitation Techniques**<img src="https://i.imgur.com/fuGAT8Q.png" width="50"> 
    - **Business Logic Errors**: Identifying and exploiting flaws in application processes.
    - **API Security**: Testing for insecure endpoints, improper authentication.
    - **OAuth Flaws**: Exploiting misconfigurations in OAuth implementations.
@@ -218,7 +218,7 @@
 
 <img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
-## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  15. **Post-Exploitation Tactics**<img src="https://i.imgur.com/QLIhxDR.png" width="50"> 
+## <img src="https://i.imgur.com/3XDgLGu.png" width="50">  15. **Post-Exploitation Tactics**<img src="https://i.imgur.com/3XDgLGu.png" width="50"> 
    - **Data Exfiltration**: Techniques for extracting data stealthily.
    - **Maintaining Access**: Methods for creating backdoors, persistence.
    - **Privilege Escalation**: Escalating access to higher privileges within the application.
