@@ -245,7 +245,6 @@
 ## <img src="https://i.imgur.com/gyXFRmq.png" width="50">[**Reporting and Documentation**](Reporting-and-Documentation)<img src="https://i.imgur.com/gyXFRmq.png" width="50"> 
    - **Effective Reporting**: Clear, actionable findings.
    - **Remediation Recommendations**: Practical, prioritized security improvements.
-   - **File Upload Vulnerabilities**: Assessing security of file upload features.
 
 <img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
