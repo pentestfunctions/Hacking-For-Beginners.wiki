@@ -53,7 +53,8 @@ subfinder -d example.com
 ```
 
 ## Archives (Wayback Machine)
-Visit the [Wayback Machine](https://web.archive.org/) for `*.example.com`.
+- Visit the [Wayback Machine](https://web.archive.org/) for `*.example.com`.
+- https://web.archive.org/cdx/search/cdx?url=*.example.com&output=xml&fl=original&collapse=urlkey
 
 ## DNS Record Analysis
 ```bash
@@ -70,5 +71,7 @@ knockpy example.com
 ## Additional Online Tools
 ![DNSDumpster](https://img.shields.io/badge/DNSDumpster-4636D4?style=for-the-badge)
 - [DNSDumpster](https://dnsdumpster.com/)
+- https://securitytrails.com/
+- https://shodan.io/
 
 > **Note:** Always ensure you have permission to perform these actions on the target domain to avoid legal issues.
