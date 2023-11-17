@@ -86,7 +86,7 @@
 
 <img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
-## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  4. **Source Code Reconnaissance**  4. **Source Code Reconnaissance**<img src="https://i.imgur.com/QLIhxDR.png" width="50">
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50">  4. **Source Code Reconnaissance**<img src="https://i.imgur.com/QLIhxDR.png" width="50">
    - Utilizing Code Search Tools: Grep.app, GitHub, GitLab.
    - Techniques: Pattern search for sensitive data, Endpoint discovery, Dependency checking.
 
