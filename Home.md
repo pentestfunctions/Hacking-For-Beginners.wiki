@@ -3,7 +3,12 @@
   Penetration Testing Methodology Guide
   <img src="https://i.imgur.com/QLIhxDR.png" width="50">
 </h1>
-
+<div align="center">
+  <img src="https://img.shields.io/github/stars/pentestfunctions/Hacking-For-Beginners?style=social" alt="GitHub stars">
+  <img src="https://img.shields.io/github/forks/pentestfunctions/Hacking-For-Beginners?style=social" alt="GitHub forks">
+  <img src="https://img.shields.io/github/issues/pentestfunctions/Hacking-For-Beginners" alt="GitHub issues">
+  <img src="https://img.shields.io/twitter/follow/pentestfunctions?style=social" alt="Twitter Follow">
+</div>
 
 <div align="center">
 <img src="https://i.imgur.com/gt1vWeQ.png" height="250">
