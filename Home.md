@@ -125,7 +125,7 @@
 
 <img src="https://i.imgur.com/6tu60vO.gif" width= "300000" alt="horizontal super thin rainbow RGB line">
 
-## <img src="https://i.imgur.com/q5JWSAh.png" width="50">  6. **Identifying the Web Application Firewall (WAF)**<img src="https://i.imgur.com/q5JWSAh.png" width="50"> 
+## <img src="https://i.imgur.com/QfYgLKs.png" width="50">  6. **Identifying the Web Application Firewall (WAF)**<img src="https://i.imgur.com/QfYgLKs.png" width="50"> 
    - Detection: HTTP response analysis, Error code analysis.
    - Evasion: IP rotation, Custom encryption of payloads, Using known bypass techniques.
 
