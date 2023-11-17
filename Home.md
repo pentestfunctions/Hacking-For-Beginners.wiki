@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/HotCakeX/.github/main/Pictures/SVG/Welcome%20to%20the%20wiki%202.svg" width="450">
+<img src="https://i.imgur.com/bzRD2Pq.png" width="450">
 </div>
 
 # Comprehensive Penetration Testing Guide
@@ -233,5 +233,75 @@
 - Balancing Offensive Capabilities with Legal Constraints [Placeholder Link]
 - Responsible Disclosure and Bug Bounty Programs [Placeholder Link]
 - Legal Considerations in Penetration Testing Contracts [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Industrial Control Systems (ICS) Security
+
+- Understanding ICS and SCADA Systems [Placeholder Link]
+- Penetration Testing in ICS Environments [Placeholder Link]
+- ICS Specific Malware and Attack Vectors [Placeholder Link]
+- Defense Strategies for ICS Systems [Placeholder Link]
+- Case Studies of Major ICS Breaches [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Advanced Cloud Security and Penetration Testing
+
+- Exploiting Cloud Platforms and Services [Placeholder Link]
+- Security in Multi-Cloud Environments [Placeholder Link]
+- Cloud Native Technologies and Security Challenges [Placeholder Link]
+- Automating Cloud Security Assessments [Placeholder Link]
+- Secure Cloud Architecture and Design [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Automotive Security Testing
+
+- Car Hacking and Automotive Security Threats [Placeholder Link]
+- Penetration Testing for Vehicle Systems [Placeholder Link]
+- Securing Connected and Autonomous Vehicles [Placeholder Link]
+- Vehicle Communication Systems Security [Placeholder Link]
+- Research and Trends in Automotive Cybersecurity [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Supply Chain and Third-Party Security
+
+- Assessing Supply Chain Cyber Risks [Placeholder Link]
+- Third-Party Vendor Risk Management [Placeholder Link]
+- Penetration Testing in Supply Chain Ecosystems [Placeholder Link]
+- Securing Software Supply Chain [Placeholder Link]
+- Best Practices for Supply Chain Security [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Quantum Computing and Cybersecurity
+
+- Quantum Computing Basics [Placeholder Link]
+- Impact of Quantum Computing on Cryptography [Placeholder Link]
+- Preparing for Post-Quantum Cryptography [Placeholder Link]
+- Quantum Key Distribution and Quantum Cryptography [Placeholder Link]
+- Future Challenges and Opportunities in Quantum Security [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Privacy Enhancing Technologies
+
+- Techniques for Data Anonymization [Placeholder Link]
+- Implementing Secure Multi-Party Computation [Placeholder Link]
+- Differential Privacy in Practice [Placeholder Link]
+- Privacy in Blockchain and Distributed Ledgers [Placeholder Link]
+- Future Trends in Privacy Technologies [Placeholder Link]
+
+<br>
+
+## <img src="https://i.imgur.com/QLIhxDR.png" width="50"> Security Education and Training
+
+- Developing Cybersecurity Training Programs [Placeholder Link]
+- Simulation and Gamification in Security Training [Placeholder Link]
+- Best Practices for Security Awareness Campaigns [Placeholder Link]
+- Advanced Training for Security Professionals [Placeholder Link]
+- Measuring the Effectiveness of Security Training [Placeholder Link]
 
 <br>
