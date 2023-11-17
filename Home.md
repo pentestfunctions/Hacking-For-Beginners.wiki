@@ -1,8 +1,34 @@
 <div align="center">
 <img src="https://i.imgur.com/oIdQ0TL.png" width="450">
 </div>
+<h6 align="center">
+<a href="https://twitter.com/intent/tweet?text=Check out the Hacking-For-Beginners repository for pentesting resources and cheatsheets: https://github.com/pentestfunctions/Hacking-For-Beginners" target="_blank">
+  <img src="https://github.com/HotCakeX/Harden-Windows-Security/raw/main/images/SVGs/Twitter with URL.svg" alt="Twitter Share button">
+</a>
+<h6>
 
 # Comprehensive Penetration Testing Methodology Guide
+
+
+
+<details>
+  <summary>Penetration Testing and Security Tools</summary>
+
+  | Tool        | Description                                                      | Official Website                                      |
+  |:------------|:-----------------------------------------------------------------|:------------------------------------------------------|
+  | Tails       | Live operating system for privacy and anonymity                   | [Tails Official Website](https://tails.boum.org/)    |
+  | Kali Linux  | Penetration testing and ethical hacking Linux distribution        | [Kali Linux Official Website](https://www.kali.org/) |
+  | Tor         | Anonymity network for online privacy and censorship resistance    | [Tor Official Website](https://www.torproject.org/) |
+  | Metasploit  | Penetration testing and exploitation framework                    | [Metasploit Official Website](https://www.metasploit.com/) |
+  | Wireshark   | Network protocol analyzer and packet capture tool                | [Wireshark Official Website](https://www.wireshark.org/) |
+  | Nmap        | Network discovery and security auditing tool                      | [Nmap Official Website](https://nmap.org/)          |
+  | Burp Suite  | Web vulnerability scanner and proxy tool                         | [Burp Suite Official Website](https://portswigger.net/burp) |
+  | OWASP Zap   | Open-source web application security scanner                      | [OWASP Zap Official Website](https://www.zaproxy.org/) |
+  | Snort       | Network intrusion detection and prevention system                | [Snort Official Website](https://www.snort.org/)    |
+  | GPG         | GNU Privacy Guard for encryption and digital signatures          | [GPG Official Website](https://gnupg.org/)          |
+
+</details>
+
 
 ## <img src="https://i.imgur.com/3w50V7U.png" width="50">  **Identifying Subdomains** <img src="https://i.imgur.com/3w50V7U.png" width="50">
    - Techniques: DNS enumeration, Search engine discovery, Certificate transparency logs.
