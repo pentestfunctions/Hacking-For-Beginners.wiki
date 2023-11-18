@@ -56,6 +56,14 @@ subfinder -d example.com
 - Visit the [Wayback Machine](https://web.archive.org/) for `*.example.com`.
 - https://web.archive.org/cdx/search/cdx?url=*.example.com&output=xml&fl=original&collapse=urlkey
 
+1. This command if you have zenity installed will launch a box for you to type into if the variable "$target" is not set.
+2. Use the domain like "site.com" and not "https://site.com" or "www.site.com" 
+3. It will then reach out to the web archive and look for cached webpages, then retrieve the domains. You will also need httpx in path.
+4. To install httpx you can do so with ```go install -v github.com/projectdiscovery/httpx/cmd/httpx@latest```
+```bash
+[ -z "$target" ] && target=$(zenity --entry --text "What is your target?" --title "Set Target Variable") && echo "You have chosen: $target"; [ -n "$target" ] && curl -s 'https://web.archive.org/cdx/search/cdx?url=*.owlsec.io&output=xml&fl=original&collapse=urlkey' | grep -oP 'https?://[^/]*' | sort -u | httpx -u $target -title -tech-detect -status-code -cl -ct -location -rt -lc -wc -server -method -ip -cname -cdn -probe  -silent
+```
+
 ## DNS Record Analysis
 ```bash
 dig +short example.com
